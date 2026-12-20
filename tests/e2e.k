@@ -13,5 +13,7 @@ fn main() {
     let none = ipc_broadcast::publish_event(b, 64);
     assert(!none.ok && none.rc == 2);
     assert(ipc_broadcast::broadcast_diagnostic(none.rc) == "no live peer listening on broadcast bus");
+    let e1 = ipc_broadcast::publish_event(b, -1);
+    assert(!e1.ok && e1.rc == 1);
     print("E2E OK");
 }
