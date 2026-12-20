@@ -1,6 +1,6 @@
 # k-ipc-broadcast
 
-K1114 · 本地广播 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1114 · 本地广播 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 本地进程间事件广播器，向所有在线对端扇出带序号事件并跳过已退出的对端句柄。
 
@@ -11,7 +11,7 @@ K1114 · 本地广播 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ipc_broadcast;`：
 
 ```sh
-k add kense-labs/k-ipc-broadcast --version "^0.1.0"
+k add kense-labs/k-ipc-broadcast --version "^0.1.1"
 k lock
 k audit
 ```
