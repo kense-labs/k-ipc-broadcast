@@ -1,7 +1,7 @@
 namespace ipc_broadcast;
 
 import std;
-import .internal.core;
+import .internal.ipc_broadcast_core;
 
 struct LocalBus {
     peers:      i64    = 3,
@@ -24,7 +24,7 @@ fn broadcast_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn publish_event(b: LocalBus&, payload_bytes: i64) -> BroadcastResult {
-    if !core::msg_ok(payload_bytes) {
+    if !ipc_broadcast_core::msg_ok(payload_bytes) {
         return BroadcastResult { ok: false, rc: 1, .. };
     }
     var n: i64 = 0;
