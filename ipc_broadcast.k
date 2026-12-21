@@ -30,7 +30,7 @@ fn publish_event(b: LocalBus&, payload_bytes: i64) -> BroadcastResult {
     var n: i64 = 0;
     for i in 0..b.peers {
         if b.peer_alive[i] == 1 {
-            b.peer_recv[i] += 1;
+            b.peer_recv[(i) & 7] += 1;
             n += 1;
         }
     }
